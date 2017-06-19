@@ -1,2 +1,5 @@
 Welcome to the david-tian.github.io wiki!
-hahhaha
+<html>
+<head></head>
+<title>David博客</title>
+</html>
